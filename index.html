@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Space Shooter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="ui-layer">
+            <div id="hud" class="hidden">
+                <div class="hud-item">SCORE: <span id="score">0</span></div>
+                <div class="hud-item">LEVEL: <span id="level">1</span></div>
+                <div class="hud-item">HP: <div id="hp-bar">
+                        <div id="hp-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="start-screen" class="screen">
+                <h1>NEON BLASTER</h1>
+                <div class="difficulty-select">
+                    <label>DIFFICULTY:</label>
+                    <select id="difficulty">
+                        <option value="1">NOVICE</option>
+                        <option value="2">CADET</option>
+                        <option value="3">VETERAN</option>
+                        <option value="4">ELITE</option>
+                        <option value="5">LEGEND</option>
+                    </select>
+                </div>
+                <button id="start-btn" class="neon-btn">START MISSION</button>
+                <div class="controls-info">
+                    <p>ARROWS: MOVE | SPACE: SHOOT | ESC: PAUSE</p>
+                </div>
+            </div>
+
+            <div id="pause-screen" class="screen hidden">
+                <h2>SYSTEM PAUSED</h2>
+                <button id="resume-btn" class="neon-btn">RESUME</button>
+                <button id="quit-btn" class="neon-btn">ABORT MISSION</button>
+            </div>
+
+            <div id="game-over-screen" class="screen hidden">
+                <h2 id="game-over-title">MISSION FAILED</h2>
+                <p>FINAL SCORE: <span id="final-score">0</span></p>
+                <button id="restart-btn" class="neon-btn">RETRY</button>
+            </div>
+
+            <div id="level-transition" class="screen hidden">
+                <h2 id="level-title">STAGE 1</h2>
+                <p>READY...</p>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
